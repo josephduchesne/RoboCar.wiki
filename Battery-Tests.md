@@ -5,7 +5,9 @@
   **11949sec: 3h19m:** 361mAh
 
 
-2. 1200mAh 7.4V LiPo Single Battery with 4 Motors at 60% PWM
+2. 1200mAh 7.4V LiPo Single Battery 
+  * 4 Motors at 60% PWM
+  * `cat /dev/urandom | gzip > /dev/null`
   * 22:50:46 up  1:17,  2 users,  load average: 2.18, 2.07, 2.01
   
   **4670.61sec: 1h17min:** 925mAh 
