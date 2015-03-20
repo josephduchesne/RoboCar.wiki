@@ -1,5 +1,5 @@
 Welcome to the RoboCar wiki!
 
-[Bill of Materials]
+[[Bill of Materials]]
 
-[Battery Tests]
+[[Battery Tests]]
